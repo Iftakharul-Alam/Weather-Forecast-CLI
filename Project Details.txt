@@ -1,0 +1,49 @@
+Weather Forecast CLI
+
+Language: Python 3.10+
+Interface: Command-Line Interface (CLI)
+Weather API: Open-Meteo
+External Python Libraries: None required
+
+Software features
+- Live weather: Temperature, humidity, wind speed, precipitation, and weather conditions.
+- 7-day forecast: Daily high and low temperatures, rainfall probability, and weather descriptions.
+- Hourly forecast: View upcoming hourly temperature, precipitation, and wind conditions.
+- City search: Find locations by city name and country.
+- Temperature units: Celsius and Fahrenheit.
+- Wind speed units: km/h and mph.
+- Offline caching: View previously downloaded forecasts when the internet is unavailable.
+- Weather reports: Export forecasts to CSV or JSON.
+- Colorful CLI: Readable tables, weather symbols, and organized terminal output.
+- Automation-friendly: Run commands from scripts or scheduled tasks.
+- No API key required: Uses Open-Meteo's public non-commercial API.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code, PowerShell, or a terminal.
+Step 3: Start the application:
+Bash
+python weather_forecast.py
+
+The application will ask you to enter a city.
+
+Step 4: Alternatively, use these commands:
+Bash
+# Current weather
+python weather_forecast.py "Kuala Lumpur" --mode current
+
+# Seven-day forecast
+python weather_forecast.py "Dhaka" --mode daily
+
+# Hourly forecast
+python weather_forecast.py "London" --mode hourly --hours 24
+
+# Fahrenheit
+python weather_forecast.py "New York" --unit fahrenheit
+
+# Export forecast
+python weather_forecast.py "Tokyo" --export forecast.csv
+
+# Use cached forecast
+python weather_forecast.py "Tokyo" --offline
